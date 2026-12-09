@@ -1,0 +1,22 @@
+{
+  "cuda": "13.0",
+  "cudnn": 92801,
+  "cudnn_benchmark": false,
+  "deterministic_algorithms": true,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "gpu_memory_bytes": 15637086208,
+  "logical_cpus": 2,
+  "packages": {
+    "matplotlib": "3.10.0",
+    "mlflow": "3.7.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sqlalchemy": "2.0.43",
+    "torch": "2.14.1+cu130"
+  },
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "tf32": false,
+  "torch_threads": 2
+}

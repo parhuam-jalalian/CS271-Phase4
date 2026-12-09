@@ -1,0 +1,7 @@
+# Colab Step 1 installs these matched logging dependencies.
+mlflow==3.7.0
+SQLAlchemy==2.0.43
+packaging==25.0
+# Retain Colab's installed PyTorch/CUDA pairing. Actual versions are in
+# provenance/environment.json. NumPy, pandas and Matplotlib are supplied by
+# Colab and recorded there; they are also needed for make_paper_figures.py.
